@@ -24,15 +24,15 @@ export function generateInsights(answers: Answers): Insight[] {
       icon: '⏰',
       title: 'Next-Day Follow-Up Leaves Money on the Table',
       description:
-        'You\'re faster than most, but "next day" in storm season means 3-5 competitors already made contact. Shaving your response to under an hour can boost close rates by 15-20%.',
+        'You\'re faster than most, but "next day" in storm season means 3-5 competitors already made contact. Shaving your response to under an hour can lift your close rate.',
       category: 'speed',
     });
   } else if (answers.follow_up_speed === 'same_day') {
     insights.push({
       icon: '👍',
-      title: 'Good Speed — But There\'s Another Gear',
+      title: 'Good Speed: But There\'s Another Gear',
       description:
-        'Same-day follow-up puts you ahead of 60% of competitors. But the top closers respond within 60 minutes. That gap is where the biggest deals live.',
+        'Same-day follow-up puts you ahead of many competitors. But the top closers respond within 60 minutes. That gap is where the biggest deals live.',
       category: 'speed',
     });
   }
@@ -41,9 +41,9 @@ export function generateInsights(answers: Answers): Insight[] {
   if (answers.automation === 'none') {
     insights.push({
       icon: '🔄',
-      title: 'You\'re Losing Leads That Said "Not Yet" — Not "No"',
+      title: 'You\'re Losing Leads That Said "Not Yet": Not "No"',
       description:
-        'Without automated follow-up, unconverted leads disappear forever. Industry data shows 35-50% of storm leads convert on the 3rd-7th touch. You\'re stopping at one.',
+        'Without automated follow-up, unconverted leads disappear forever. Many storm leads only convert after several touches. You\'re stopping at one.',
       category: 'automation',
     });
   } else if (answers.automation === 'partial') {
@@ -72,7 +72,7 @@ export function generateInsights(answers: Answers): Insight[] {
       icon: '📋',
       title: 'Spreadsheets Don\'t Follow Up For You',
       description:
-        'Spreadsheets track data — they don\'t act on it. A CRM with automation can turn your lead list into a closing machine that works 24/7, even when you\'re on a job site.',
+        'Spreadsheets track data, they don\'t act on it. A CRM with automation can turn your lead list into a closing machine that works 24/7, even when you\'re on a job site.',
       category: 'tracking',
     });
   }
@@ -84,7 +84,7 @@ export function generateInsights(answers: Answers): Insight[] {
       icon: '🎯',
       title: 'Your Close Rate Has Massive Upside',
       description:
-        `At ${answers.close_rate}%, you're closing well below the industry average of 35%. This isn't about working harder — it's about speed, follow-up systems, and tracking. Fix those three things and watch this number climb.`,
+        `At ${answers.close_rate}%, you're closing well below the industry average of 35%. This isn't about working harder, it's about speed, follow-up systems, and tracking. Fix those three things and watch this number climb.`,
       category: 'close_rate',
     });
   } else if (closeRate < 0.25) {
@@ -92,7 +92,7 @@ export function generateInsights(answers: Answers): Insight[] {
       icon: '📈',
       title: 'Close Rate Below Industry Average',
       description:
-        `You're at ${answers.close_rate}% — the industry benchmark with proper systems is 35%. That gap represents thousands in revenue per month. Small improvements in your process can close it.`,
+        `You're at ${answers.close_rate}%, the industry benchmark with proper systems is 35%. That gap represents thousands in revenue per month. Small improvements in your process can close it.`,
       category: 'close_rate',
     });
   }
@@ -103,7 +103,7 @@ export function generateInsights(answers: Answers): Insight[] {
       icon: '🏆',
       title: 'Your Speed Is a Competitive Advantage',
       description:
-        'Responding within an hour puts you in the top 10% of storm restoration companies. Pair this with automated nurture sequences and you\'ll dominate your market.',
+        'Responding within an hour puts you among the fastest storm restoration companies. Pair this with automated nurture sequences and you\'ll dominate your market.',
       category: 'speed',
     });
   }
@@ -113,7 +113,7 @@ export function generateInsights(answers: Answers): Insight[] {
       icon: '✅',
       title: 'Automation Is Working For You',
       description:
-        'Fully automated follow-up means you\'re recapturing leads that most competitors lose. Make sure your sequences are optimized — even small copy tweaks can boost conversions 10-15%.',
+        'Fully automated follow-up means you\'re recapturing leads that most competitors lose. Make sure your sequences are optimized, even small copy tweaks can lift conversions.',
       category: 'automation',
     });
   }
@@ -123,7 +123,7 @@ export function generateInsights(answers: Answers): Insight[] {
       icon: '💪',
       title: 'Your CRM Is Your Secret Weapon',
       description:
-        'Having a CRM puts you ahead of 70% of storm restoration companies. Make sure it\'s integrated with your follow-up automation for maximum impact.',
+        'Having a CRM puts you ahead of many storm restoration companies. Make sure it\'s integrated with your follow-up automation for maximum impact.',
       category: 'tracking',
     });
   }
@@ -134,7 +134,7 @@ export function generateInsights(answers: Answers): Insight[] {
       icon: '💰',
       title: 'Revenue Recovery Starts With Systems',
       description:
-        'The highest-performing storm restoration companies share one thing: systems that run without them. Speed, automation, and tracking — nail those three and revenue follows.',
+        'The highest-performing storm restoration companies share one thing: systems that run without them. Speed, automation, and tracking, nail those three and revenue follows.',
       category: 'general',
     });
   }

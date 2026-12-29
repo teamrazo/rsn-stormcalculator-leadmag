@@ -55,7 +55,7 @@ function TrustBadgeRow({ items }: { items: Array<{ label: string; icon: any }> }
 function ProofLayer() {
   const proofItems = [
     'Leads contacted in 5 min convert 100× more',
-    'Most contractors lose 20–40% of storm revenue to slow follow-up',
+    'Most contractors lose storm revenue to slow follow-up',
     'Speed-to-contact is the #1 driver of close rate',
   ];
 
@@ -143,7 +143,7 @@ export default async function StatePage({
   const faqItems = [
     {
       q: `How much storm revenue are ${stateName} restoration companies losing?`,
-      a: `Most ${stateName}-area restoration businesses lose 20–40% of potential storm revenue due to slow lead follow-up, no automation, and manual tracking. The RazoRSharp Storm Revenue Calculator shows your exact gap in under 90 seconds.`,
+      a: `Most ${stateName}-area restoration businesses lose storm revenue due to slow lead follow-up, no automation, and manual tracking. The RazoRSharp Storm Revenue Calculator shows your exact gap in under 90 seconds.`,
     },
     {
       q: `What cities in ${stateName} does RazoRSharp Networks serve?`,
@@ -219,7 +219,7 @@ export default async function StatePage({
               <p>
                 RazoRSharp Networks&apos; TimeBACK system helps {stateName} roofing, siding, and multi-trade
                 restoration companies automate lead follow-up, score their operational readiness, and close the
-                revenue gap — starting in under 90 seconds.
+                revenue gap, starting in under 90 seconds.
               </p>
             </div>
           </div>

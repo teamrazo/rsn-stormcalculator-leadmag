@@ -35,7 +35,7 @@ const PANELS: Record<Panel, {
     endpoint: '/api/feature-recommendation',
     messageKey: 'recommendation',
     messageLabel: 'What would make this tool more valuable to you?',
-    messageHelp: 'Feature ideas, integrations, anything that would unlock more leverage for your business.',
+    messageHelp: 'Feature ideas, integrations, anything that would give your business more leverage.',
     rows: 6,
     submitLabel: 'Submit recommendation',
     successTitle: 'Thanks for the feedback',

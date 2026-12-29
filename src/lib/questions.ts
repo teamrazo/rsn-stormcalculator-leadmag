@@ -20,7 +20,7 @@ export const questions: Question[] = [
   {
     id: 'monthly_leads',
     title: 'How many storm-related leads do you get per month?',
-    subtitle: 'Include door knocks, calls, referrals — all of them.',
+    subtitle: 'Include door knocks, calls, referrals, all of them.',
     type: 'slider',
     min: 10,
     max: 500,
@@ -43,7 +43,7 @@ export const questions: Question[] = [
   {
     id: 'close_rate',
     title: 'What percentage of leads actually become paying customers?',
-    subtitle: 'Be honest — most companies close between 15-30%.',
+    subtitle: 'Be honest, most companies close between 15-30%.',
     type: 'slider',
     min: 5,
     max: 80,
@@ -54,7 +54,7 @@ export const questions: Question[] = [
   {
     id: 'follow_up_speed',
     title: 'How quickly do you follow up after a storm event?',
-    subtitle: 'Speed kills — or in this case, speed closes.',
+    subtitle: 'Speed kills, or in this case, speed closes.',
     type: 'options',
     options: [
       { label: 'Within 1 hour', value: 'within_1_hour' },
@@ -67,12 +67,12 @@ export const questions: Question[] = [
   {
     id: 'automation',
     title: 'Do you have automated follow-up sequences for unconverted leads?',
-    subtitle: 'Texts, emails, reminders — anything that runs without you.',
+    subtitle: 'Texts, emails, reminders, anything that runs without you.',
     type: 'options',
     options: [
       { label: 'Yes, fully automated', value: 'full' },
-      { label: 'Partially — some manual follow-up', value: 'partial' },
-      { label: "No — if they don't answer, we move on", value: 'none' },
+      { label: 'Partially: some manual follow-up', value: 'partial' },
+      { label: "No: if they don't answer, we move on", value: 'none' },
     ],
   },
   {

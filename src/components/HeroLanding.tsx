@@ -109,7 +109,7 @@ export default function HeroLanding({ onStart }: HeroLandingProps) {
             </h1>
 
             <p className="mt-2 max-w-2xl text-base leading-7 text-brand-muted-light sm:text-lg">
-              Find out how much revenue, time, and efficiency you&apos;re leaving behind — in 90 seconds.
+              Find out how much revenue, time, and efficiency you&apos;re leaving behind, in 90 seconds.
             </p>
           </motion.div>
 
@@ -125,7 +125,7 @@ export default function HeroLanding({ onStart }: HeroLandingProps) {
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              Calculate Your Storm Revenue Gap — Free
+              Calculate Your Storm Revenue Gap, Free
             </motion.button>
             <TrustBadgeRow className="mt-4 justify-start" />
           </motion.div>

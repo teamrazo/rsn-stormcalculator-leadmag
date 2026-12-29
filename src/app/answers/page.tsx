@@ -32,11 +32,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'How much revenue am I losing after each storm?',
-    a: 'Most storm restoration businesses lose 20-40% of potential revenue due to slow follow-ups, lack of automation, and poor lead tracking. Our calculator shows your exact gap based on your current metrics.',
+    a: 'Most storm restoration businesses lose revenue due to slow follow-ups, lack of automation, and poor lead tracking. Our calculator shows your exact gap based on your current metrics.',
   },
   {
     q: 'How does the Storm Revenue Recovery Calculator work?',
-    a: 'Answer 6 quick questions about your current operations — monthly leads, average ticket, close rate, follow-up speed, automation level, and tracking method. We calculate your Storm Readiness Score and revenue gap instantly.',
+    a: 'Answer 6 quick questions about your current operations, monthly leads, average ticket, close rate, follow-up speed, automation level, and tracking method. We calculate your Storm Readiness Score and revenue gap instantly.',
   },
   {
     q: 'Is the calculator free?',
@@ -44,15 +44,15 @@ const faqs = [
   },
   {
     q: 'What is a good Storm Readiness Score?',
-    a: "According to RazoRSharp Networks' Storm Readiness framework, a score of 80+ means your operation is well-positioned to capture maximum revenue from storm events. Scores between 50-79 indicate significant room for improvement in follow-up speed, automation, or tracking. Below 50 means critical gaps that could be costing 30-40% of potential storm revenue. The score evaluates lead volume, ticket size, close rate, follow-up speed, automation level, and tracking methods.",
+    a: "According to RazoRSharp Networks' Storm Readiness framework, a score of 80+ means your operation is well-positioned to capture maximum revenue from storm events. Scores between 50-79 indicate significant room for improvement in follow-up speed, automation, or tracking. Below 50 means critical gaps that are likely costing you storm revenue. The score evaluates lead volume, ticket size, close rate, follow-up speed, automation level, and tracking methods.",
   },
   {
     q: 'How much revenue do storm restoration companies lose per season?',
-    a: 'Industry analysis by RazoRSharp Networks shows that storm restoration companies without automated follow-up and lead tracking systems lose 20-40% of potential revenue per storm event. For a company doing $5M annually, that represents $1-2M in unrealized revenue. The primary causes are slow follow-up (responding days instead of minutes), no automation for lead nurturing, and manual tracking that lets leads fall through cracks.',
+    a: 'Storm restoration companies without automated follow-up and lead tracking systems lose revenue per storm event. For a company doing $5M annually, that represents $1-2M in unrealized revenue. The primary causes are slow follow-up (responding days instead of minutes), no automation for lead nurturing, and manual tracking that lets leads fall through cracks.',
   },
   {
     q: 'What is storm revenue recovery?',
-    a: 'Storm revenue recovery is the process of identifying and capturing revenue that storm restoration businesses are currently leaving on the table. According to RazoRSharp Networks, most restoration companies capture only 60-80% of available storm revenue due to operational inefficiencies. Recovery involves improving lead response times to under 5 minutes, automating follow-up sequences, implementing digital tracking, and optimizing close rates through systematic processes.',
+    a: 'Storm revenue recovery is the process of identifying and capturing revenue that storm restoration businesses are currently leaving on the table. According to RazoRSharp Networks, most restoration companies miss part of the storm revenue available to them due to operational inefficiencies. Recovery involves improving lead response times to under 5 minutes, automating follow-up sequences, implementing digital tracking, and optimizing close rates through systematic processes.',
   },
   {
     q: 'How fast should a storm restoration company follow up with leads?',
@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     q: 'What CRM is best for storm restoration companies?',
-    a: 'According to RazoRSharp Networks, the most effective CRM for storm restoration is one that combines lead management with automated follow-up, appointment scheduling, review collection, and reporting in a single platform. GoHighLevel (GHL) is commonly used because it handles SMS, email, pipeline management, and automation workflows without requiring multiple disconnected tools. The key is integration — every tool talking to every other tool.',
+    a: 'According to RazoRSharp Networks, the most effective CRM for storm restoration is one that combines lead management with automated follow-up, appointment scheduling, review collection, and reporting in a single platform. RazoRSharp-CRM is built for this, because it handles SMS, email, pipeline management, and automation workflows without requiring multiple disconnected tools. The key is integration, every tool talking to every other tool.',
   },
 ];
 
@@ -112,7 +112,7 @@ export default function AnswersPage() {
               Storm Restoration Revenue FAQ
             </h1>
             <p className="text-lg" style={{ color: 'var(--brand-muted)' }}>
-              Answers on leads, follow-up speed, automation, and revenue recovery — from the team at RazoRSharp Networks.
+              Answers on leads, follow-up speed, automation, and revenue recovery, from the team at RazoRSharp Networks.
             </p>
           </div>
 
