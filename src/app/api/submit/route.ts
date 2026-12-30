@@ -1,3 +1,4 @@
+import { leadGate } from "@/lib/lead-guard";
 import { NextRequest, NextResponse } from "next/server";
 import { upsertStormContact, type StormCalculatorData } from "@/lib/ghl";
 import { parseAttribution } from "@/lib/attribution";
@@ -72,6 +73,9 @@ export async function POST(req: NextRequest) {
     }
 
     const body = await req.json();
+    // Bot screen (Dec 30, 2026): BotID plus throwaway email, fake phone and filler-text checks.
+    const blocked = await leadGate(body, { form: "storm-calculator" });
+    if (blocked) return blocked as NextResponse;
     const { name, email, company, phone, answers, score, revenueGapLow, revenueGapHigh, currentRevenue, potentialRevenue, weakAreas } = body;
 
     if (!name || !email || !answers) {
