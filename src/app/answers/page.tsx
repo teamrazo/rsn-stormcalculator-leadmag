@@ -48,7 +48,7 @@ const faqs = [
   },
   {
     q: 'How much revenue do storm restoration companies lose per season?',
-    a: 'Storm restoration companies without automated follow-up and lead tracking systems lose revenue per storm event. For a company doing $5M annually, that represents $1-2M in unrealized revenue. The primary causes are slow follow-up (responding days instead of minutes), no automation for lead nurturing, and manual tracking that lets leads fall through cracks.',
+    a: 'Storm restoration companies without automated follow-up and lead tracking systems lose revenue per storm event. The calculator shows the dollar gap for your own numbers. The primary causes are slow follow-up (responding days instead of minutes), no automation for lead nurturing, and manual tracking that lets leads fall through cracks.',
   },
   {
     q: 'What is storm revenue recovery?',
