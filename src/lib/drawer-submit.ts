@@ -7,6 +7,7 @@
 //   5. post a Slack notification (fails open)
 // GHL and Slack steps never block the response. No secrets or PII are logged.
 
+import { leadGate } from './lead-guard';
 import { NextResponse } from 'next/server';
 import { enforceMaxBody, enforceOriginAllowlist, enforceRateLimit, isValidEmail } from '@/lib/api-helpers';
 import { NOTIFY_TAGS, sendSlackNotification, triggerGHLWorkflow } from '@/lib/notifications';
@@ -73,6 +74,10 @@ export async function handleDrawerSubmit(request: Request, kind: DrawerKind): Pr
   } catch {
     return NextResponse.json({ ok: false, error: 'Invalid JSON' }, { status: 400 });
   }
+
+  // Bot screen (Dec 30, 2026): BotID plus throwaway email, fake phone and filler-text checks.
+  const gate = await leadGate(body, { form: cfg.route });
+  if (gate) return gate as NextResponse;
 
   const name = String(body.name || '').trim().slice(0, 200);
   const email = String(body.email || '').trim().slice(0, 250);
