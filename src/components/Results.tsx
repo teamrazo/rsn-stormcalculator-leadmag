@@ -132,7 +132,7 @@ export default function Results({ result, insights }: ResultsProps) {
         <div className="grid gap-3 md:grid-cols-3">
           {[
             'Leads followed up in 5 min convert 100× more',
-            'Most restoration businesses lose 20–40% of storm revenue',
+            'Most restoration businesses lose storm revenue',
             'Speed-to-contact is the #1 driver of close rate',
           ].map((item) => (
             <div
@@ -166,7 +166,7 @@ export default function Results({ result, insights }: ResultsProps) {
           <blockquote className="border-l-2 border-brand-primary pl-4 text-base italic leading-relaxed text-brand-muted-light md:text-lg">
             “Before RazoRSharp Networks, I was the reminder system for the whole company. Now the follow-up is getting handled by the business itself.”
           </blockquote>
-          <p className="mt-3 text-sm font-semibold text-brand-fg">— Cody Wilson, Texas Dent Company</p>
+          <p className="mt-3 text-sm font-semibold text-brand-fg">, Cody Wilson, Texas Dent Company</p>
         </div>
       </motion.div>
 
@@ -223,7 +223,7 @@ export default function Results({ result, insights }: ResultsProps) {
               Get Your Personalized AI Audit →
             </motion.a>
             <p className="text-xs text-brand-muted mt-3">
-              See the exact systems that close the gap — built for your business.
+              See the exact systems that close the gap, built for your business.
             </p>
             <p className="text-xs text-brand-muted mt-6">
               Or{' '}
@@ -236,7 +236,7 @@ export default function Results({ result, insights }: ResultsProps) {
           // Low/mid scorers → Webclass (need education first)
           <>
             <p className="text-brand-muted mb-4">
-              See exactly how top restoration companies are closing the gap — and how you can too.
+              See exactly how top restoration companies are closing the gap, and how you can too.
             </p>
             <motion.a
               href="https://webclass.razorsharpnetworks.com/"
@@ -246,7 +246,7 @@ export default function Results({ result, insights }: ResultsProps) {
               whileHover={{ scale: 1.03, y: -2 }}
               whileTap={{ scale: 0.98 }}
             >
-              Watch the Free Webclass — Close Your Revenue Gap →
+              Watch the Free Webclass, Close Your Revenue Gap →
             </motion.a>
             <p className="text-xs text-brand-muted mt-3">
               Free training. Learn the systems that capture every storm opportunity.
@@ -269,7 +269,7 @@ export default function Results({ result, insights }: ResultsProps) {
           rel="noopener noreferrer"
           className="text-brand-primary font-semibold hover:underline"
         >
-          Take the Free AI Growth Audit — 8 questions, 2 minutes →
+          Take the Free AI Growth Audit, 8 questions, 2 minutes →
         </a>
       </motion.div>
     </motion.div>

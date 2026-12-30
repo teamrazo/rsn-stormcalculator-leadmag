@@ -51,15 +51,15 @@ function buildFaqs(city: string, state: string, stateCode: string, annualStorms:
   return [
     {
       q: `How much revenue are ${city} storm restoration companies losing after each event?`,
-      a: `Most ${city}-area restoration businesses lose 20–40% of potential storm revenue due to slow lead follow-up, no automation, and manual tracking. With ${annualStorms}+ storm events per year in the ${state} region, even a 10% improvement in conversion can add tens of thousands of dollars per season. The RazoRSharp Storm Revenue Calculator shows your exact gap in under 90 seconds.`,
+      a: `Most ${city}-area restoration businesses lose storm revenue due to slow lead follow-up, no automation, and manual tracking. With ${annualStorms}+ storm events per year in the ${state} region, even a 10% improvement in conversion can add tens of thousands of dollars per season. The RazoRSharp Storm Revenue Calculator shows your exact gap in under 90 seconds.`,
     },
     {
       q: `When is hail season in ${city}, ${stateCode}?`,
-      a: `The peak hail and storm season in ${city} runs ${peakSeason}. During this window, ${city}-area contractors typically see ${avgHailSize}-sized hail that causes significant ${primaryService} and ${secondaryService} damage. Preparation — automated follow-up, CRM pipelines, and rapid-response crews — before the season starts is the single biggest driver of revenue capture.`,
+      a: `The peak hail and storm season in ${city} runs ${peakSeason}. During this window, ${city}-area contractors typically see ${avgHailSize}-sized hail that causes significant ${primaryService} and ${secondaryService} damage. Preparation, automated follow-up, CRM pipelines, and rapid-response crews, before the season starts is the single biggest driver of revenue capture.`,
     },
     {
       q: `What is a Storm Readiness Score for a ${city} restoration business?`,
-      a: `A Storm Readiness Score (developed by RazoRSharp Networks) measures how efficiently your business converts storm leads into paid jobs. It evaluates your monthly lead volume, average ticket size, close rate, follow-up speed, automation level, and tracking method — all the variables that determine how much of ${city}'s storm-season revenue you actually capture versus leave on the table.`,
+      a: `A Storm Readiness Score (developed by RazoRSharp Networks) measures how efficiently your business converts storm leads into paid jobs. It evaluates your monthly lead volume, average ticket size, close rate, follow-up speed, automation level, and tracking method, all the variables that determine how much of ${city}'s storm-season revenue you actually capture versus leave on the table.`,
     },
     {
       q: `How fast should a ${city} restoration contractor follow up with storm leads?`,
@@ -119,7 +119,7 @@ function TrustBadgeRow({ items }: { items: Array<{ label: string; icon: any }> }
 function ProofLayer() {
   const proofItems = [
     'Leads contacted in 5 min convert 100× more',
-    'Most contractors lose 20–40% of storm revenue to slow follow-up',
+    'Most contractors lose storm revenue to slow follow-up',
     'Speed-to-contact is the #1 driver of close rate',
   ];
 
@@ -253,11 +253,11 @@ export default async function LocationPage({
                 {' '}businesses face an average of <strong style={{ color: 'var(--brand-fg)' }}>{annualStorms}+ storm events per year</strong>, with
                 {' '}<strong style={{ color: 'var(--brand-fg)' }}>{avgHailSize}-sized hail</strong> most common during the{' '}
                 <strong style={{ color: 'var(--brand-fg)' }}>{peakSeason}</strong> peak season.
-                For restoration contractors in the {city} area, that window is worth millions in potential revenue — but only if your operation is built to capture it.
+                For restoration contractors in the {city} area, that window is worth millions in potential revenue, but only if your operation is built to capture it.
               </p>
               <p>
-                Most {city} storm restoration companies are leaving 20–40% of that revenue on the table right now.
-                Not from lack of leads — {city}&apos;s {populationFormatted}+ population generates massive demand after every major event.
+                Most {city} storm restoration companies are leaving part of that revenue on the table right now.
+                Not from lack of leads, {city}&apos;s {populationFormatted}+ population generates massive demand after every major event.
                 The gap comes from slow follow-ups, manual tracking, and no automation. The RazoRSharp Storm Revenue Calculator
                 quantifies your exact gap in 6 questions and under 90 seconds.
               </p>
@@ -310,24 +310,24 @@ export default async function LocationPage({
               How It Works
             </h2>
             <p className="mb-8 text-sm" style={{ color: 'var(--brand-muted)' }}>
-              Your {city} Storm Readiness Score in 3 steps — no signup, no fluff.
+              Your {city} Storm Readiness Score in 3 steps, no signup, no fluff.
             </p>
             <ol className="space-y-4">
               {[
                 {
                   step: '01',
                   title: 'Answer 6 Questions',
-                  body: `Tell us your monthly lead volume, average ticket size, close rate, follow-up speed, automation level, and tracking method. Everything specific to your ${city} operation — takes under 90 seconds.`,
+                  body: `Tell us your monthly lead volume, average ticket size, close rate, follow-up speed, automation level, and tracking method. Everything specific to your ${city} operation, takes under 90 seconds.`,
                 },
                 {
                   step: '02',
                   title: 'Get Your Storm Readiness Score',
-                  body: 'Receive an instant score out of 100 that benchmarks your operational readiness against top-performing restoration companies in the region. No guesswork — just your number.',
+                  body: 'Receive an instant score out of 100 that benchmarks your operational readiness against top-performing restoration companies in the region. No guesswork, just your number.',
                 },
                 {
                   step: '03',
                   title: 'See Your Revenue Gap and Fix It',
-                  body: `We calculate the exact dollar amount your ${city} business is leaving on the table after every storm, then show you the specific levers — follow-up speed, automation, close rate — that close the gap.`,
+                  body: `We calculate the exact dollar amount your ${city} business is leaving on the table after every storm, then show you the specific levers, follow-up speed, automation, close rate, that close the gap.`,
                 },
               ].map((item) => (
                 <li
@@ -362,7 +362,7 @@ export default async function LocationPage({
                 {
                   icon: 'bolt',
                   title: `${annualStorms}+ storm events per year`,
-                  body: `The ${regionName} averages more storm events annually than most US markets. Each one is a revenue event — but only for contractors with systems that activate instantly. Manual processes mean you lose the race to competitors who respond in minutes.`,
+                  body: `The ${regionName} averages more storm events annually than most US markets. Each one is a revenue event, but only for contractors with systems that activate instantly. Manual processes mean you lose the race to competitors who respond in minutes.`,
                 },
                 {
                   icon: 'hail',
@@ -377,7 +377,7 @@ export default async function LocationPage({
                 {
                   icon: 'city',
                   title: `${populationFormatted}+ population means real volume`,
-                  body: `${city}'s ${populationFormatted} residents generate substantial post-storm demand for ${topServices.slice(0, 3).join(', ')} services. The companies that capture that volume systematically — not by chance — are the ones growing year over year in the ${regionName}.`,
+                  body: `${city}'s ${populationFormatted} residents generate substantial post-storm demand for ${topServices.slice(0, 3).join(', ')} services. The companies that capture that volume systematically, not by chance, are the ones growing year over year in the ${regionName}.`,
                 },
               ].map((item) => (
                 <li
@@ -405,7 +405,7 @@ export default async function LocationPage({
           {/* FAQ section */}
           <section className="mb-14">
             <h2 className="text-2xl font-bold mb-6" style={{ color: 'var(--brand-fg)' }}>
-              Frequently Asked Questions — {city}, {stateCode}
+              Frequently Asked Questions, {city}, {stateCode}
             </h2>
             <ol className="space-y-6">
               {faqs.map(({ q, a }, i) => (
@@ -461,7 +461,7 @@ export default async function LocationPage({
             </h2>
             <p className="mb-6" style={{ color: 'var(--brand-muted)' }}>
               Your {city} competitors are already using systems like this.
-              Find your exact gap — free, 90 seconds, no obligation.
+              Find your exact gap, free, 90 seconds, no obligation.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
